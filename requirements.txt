@@ -1,0 +1,13 @@
+chromadb
+datapizza-ai
+datapizza-ai-clients-google
+python-dotenv
+matplotlib
+pandas
+pandas-stubs
+pydantic
+sentence_transformers
+scikit-learn
+tqdm
+ipykernel
+ipywidgets
